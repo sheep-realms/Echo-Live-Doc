@@ -60,6 +60,7 @@
 | [`echolive:root`](registry/echolive/root.md) | `res/data/root.js` | 注册表实例创建时创建的第一个注册表，用于在初始化阶段创建其他注册表，并为注册表值提供默认值。 |
 | [`echolive:avatar`](registry/echolive/avatar.md) | `res/data/avatar.js` | 虚拟形象，用于形象播放器。 |
 | [`echolive:border_style`](registry/echolive/border_style.md) | `res/data/border_style.js` | CSS 中所有边框样式，为[配置文件编辑器](../custom/config.md#config-editor)提供候选值。 |
+| [`echolive:color_identification_rule`](registry/echolive/color_identification_rule.md) | `res/data/color_identification_rule.js` | 色彩编码符号方案。 |
 | [`echolive:editor_controller`](registry/echolive/editor_controller.md) | `res/data/editor_controller.js` | 编辑器中的控制栏。 |
 | [`echolive:editor_controller_method`](registry/echolive/editor_controller_method.md) | `res/data/editor_controller_method.js` | 编辑器控制栏自定义方法。 |
 | [`echolive:emoji`](registry/echolive/emoji.md) | `res/data/emoji.js` | 编辑器中的表情包。 |

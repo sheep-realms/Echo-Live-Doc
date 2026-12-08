@@ -325,6 +325,7 @@
 | `high_contrast_outline_size` | "2px" | 焦点高亮边框尺寸。 |
 | `high_contrast_outline_style` | "solid" | 焦点高亮边框样式。 |
 | `protanopia_and_deuteranopia` | false | 红绿色盲。 |
+| `color_identification_rule` | "none" | 色彩编码符号方案。 |
 | `link_underline` | false | 总是显示链接下划线。 |
 | `animation_disable` | false | 禁用动画。 |
 | `power_saving_mode` | false | 禁用高开销效果。 |
